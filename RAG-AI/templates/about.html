@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | RBATA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f0f6ff;
+      --card: #ffffff;
+      --ink: #0f1f4a;
+      --muted: #4f6ea8;
+      --line: #bfdbfe;
+      --brand-a: #1d4ed8;
+      --brand-b: #ec4899;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "DM Sans", sans-serif;
+      background: radial-gradient(circle at 90% 0%, rgba(236,72,153,.18), transparent 42%), var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .page {
+      width: min(900px, 100%);
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 18px 44px rgba(37,99,235,.12);
+      padding: 28px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      gap: 12px;
+    }
+    .back-link {
+      text-decoration: none;
+      color: var(--brand-a);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    h1 {
+      margin: 2px 0 10px;
+      font-family: "Playfair Display", serif;
+      font-size: 36px;
+      background: linear-gradient(135deg, var(--brand-a), var(--brand-b));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    }
+    .intro {
+      margin: 0 0 18px;
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      background: #fff;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: var(--ink);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.65;
+      font-size: 14px;
+    }
+    .steps {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 14px;
+    }
+    .steps li { margin-bottom: 6px; }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      h1 { font-size: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <section class="page">
+    <div class="topbar">
+      <a class="back-link" href="/">← Back to Assistant</a>
+    </div>
+    <h1>About RAG Based AI Teaching Assistant</h1>
+    <p class="intro">
+      RAG Based AI Teaching Assistant is designed to help students and educators ask precise questions on their own study material and get grounded answers with source context. Instead of generic AI responses, this assistant focuses on your uploaded notes, PDFs, documents, and classroom resources.
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Why This Project Was Created</h3>
+        <p>
+          Many learners spend too much time searching long documents for one concept. This project was built to reduce that friction and make revision faster, clearer, and more reliable by turning static study files into an interactive question-answering assistant.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Purpose And Motivation</h3>
+        <p>
+          The purpose is to support focused learning and confidence in exam preparation. The motivation is practical: help users understand difficult topics quickly, avoid context switching, and keep answers linked to actual course material instead of guesses.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>How It Works</h3>
+        <ol class="steps">
+          <li>You upload learning resources such as PDFs, docs, images, and video-derived content.</li>
+          <li>Content is processed and indexed for semantic retrieval.</li>
+          <li>When you ask a question, relevant chunks are retrieved first.</li>
+          <li>The model generates an answer grounded in those retrieved chunks.</li>
+          <li>The chat interface keeps session history so you can revisit discussions.</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h3>What Makes It Useful</h3>
+        <p>
+          It combines retrieval with generation to keep responses aligned with your own materials. This makes it suitable for classroom revision, self-study, and quick concept recall where trust and relevance matter.
+        </p>
+      </article>
+    </div>
+  </section>
+</body>
+</html>

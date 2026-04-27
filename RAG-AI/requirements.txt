@@ -1,0 +1,52 @@
+# RBATA Python dependencies
+# Install with:
+#   python -m pip install -r requirements.txt
+#
+# Recommended runtime:
+#   Python 3.11+ (the repo has been used with Python 3.11/3.12/3.13)
+#
+# External tools/services used by this project and installed separately:
+# - Ollama running locally for embeddings + chat generation
+#   Required models:
+#     ollama pull bge-m3
+#     ollama pull llama3.2
+# - ffmpeg for local video/audio extraction
+# - Tesseract OCR for image OCR and scanned PDFs
+#   Set TESSERACT_CMD if it is not available on PATH
+# - Poppler for pdf2image when OCRing scanned PDFs
+#   Set POPPLER_PATH if it is not available on PATH
+#
+# Helpful environment variables another developer may need:
+# - OLLAMA_BASE_URL
+# - GOOGLE_CLIENT_ID
+# - SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM_EMAIL
+# - WHISPER_MODEL, WHISPER_TASK, WHISPER_LANGUAGE
+
+# Core web app + retrieval
+flask
+werkzeug
+requests
+numpy
+faiss-cpu
+
+# Google OAuth token verification
+google-auth
+
+# YouTube transcript ingestion
+youtube-transcript-api
+
+# Local video transcription
+openai-whisper
+
+# Document parsing + OCR
+pillow
+pytesseract
+openpyxl
+python-pptx
+python-docx
+pdfplumber
+pdf2image
+
+# Note:
+# - openai-whisper may require a compatible PyTorch build if your platform
+#   does not resolve it automatically during installation.
