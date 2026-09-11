@@ -11,7 +11,7 @@ The app also includes:
 - OCR for images and scanned PDFs
 - local video transcription with Whisper
 
-## Recommended Setup
+## Recommended Setup.
 
 For the smoothest setup on Windows, use:
 
