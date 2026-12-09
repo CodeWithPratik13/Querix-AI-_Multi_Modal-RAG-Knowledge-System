@@ -1,4 +1,9 @@
-# RAG BASED AI TEACHING ASSISTANT(RBATA)
+# RAG BASED AI TEACHING ASSISTANT (RBATA)
+
+![RAG Teaching Assistant](https://img.shields.io/badge/RAG%20Teaching%20Assistant-AI%20Learning%20Assistant-6C63FF?style=for-the-badge&logo=openai&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-Backend-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-6C63FF?style=for-the-badge&logo=ollama&logoColor=white)
 
 RBATA is a Flask-based RAG teaching assistant. It lets users upload documents, images, PDFs, and videos, build a per-user FAISS index, and ask questions against the uploaded content using local Ollama models.
 
@@ -54,11 +59,11 @@ This project uses:
 
 Official links:
 
-- Download page: <https://ollama.com/download/windows>
-- Windows docs: <https://docs.ollama.com/windows>
-- Releases: <https://github.com/ollama/ollama/releases>
-- `bge-m3` model: <https://ollama.com/library/bge-m3>
-- `llama3.2` model: <https://ollama.com/library/llama3.2>
+[![Download](https://img.shields.io/badge/Download-Ollama%20for%20Windows-2EA043?style=flat-square&logo=windows&logoColor=white)](https://ollama.com/download/windows)
+[![Docs](https://img.shields.io/badge/Docs-Windows%20Guide-2563EB?style=flat-square&logo=readthedocs&logoColor=white)](https://docs.ollama.com/windows)
+[![Releases](https://img.shields.io/badge/Releases-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ollama/ollama/releases)
+[![bge-m3](https://img.shields.io/badge/Model-bge--m3-F59E0B?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com/library/bge-m3)
+[![llama3.2](https://img.shields.io/badge/Model-llama3.2-8B5CF6?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com/library/llama3.2)
 
 Install Ollama on Windows with either of these:
 
@@ -350,10 +355,10 @@ Check:
 
 ## References
 
-- Ollama Windows docs: <https://docs.ollama.com/windows>
-- Ollama Windows download: <https://ollama.com/download/windows>
-- Ollama FAQ: <https://docs.ollama.com/faq>
-- Ollama releases: <https://github.com/ollama/ollama/releases>
-- ffmpeg downloads: <https://ffmpeg.org/download.html>
-- Tesseract installation docs: <https://tesseract-ocr.github.io/tessdoc/Installation.html>
-- Poppler project: <https://poppler.freedesktop.org/>
+[![Ollama Windows Docs](https://img.shields.io/badge/Ollama-Windows%20Docs-2563EB?style=flat-square&logo=ollama&logoColor=white)](https://docs.ollama.com/windows)
+[![Ollama Download](https://img.shields.io/badge/Ollama-Windows%20Download-2EA043?style=flat-square&logo=windows&logoColor=white)](https://ollama.com/download/windows)
+[![Ollama FAQ](https://img.shields.io/badge/Ollama-FAQ-F59E0B?style=flat-square&logo=ollama&logoColor=white)](https://docs.ollama.com/faq)
+[![Ollama Releases](https://img.shields.io/badge/Ollama-Releases-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ollama/ollama/releases)
+[![ffmpeg](https://img.shields.io/badge/ffmpeg-Downloads-007808?style=flat-square&logo=ffmpeg&logoColor=white)](https://ffmpeg.org/download.html)
+[![Tesseract](https://img.shields.io/badge/Tesseract-Install%20Docs-EF4444?style=flat-square&logo=googlechrome&logoColor=white)](https://tesseract-ocr.github.io/tessdoc/Installation.html)
+[![Poppler](https://img.shields.io/badge/Poppler-Project-8B5CF6?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://poppler.freedesktop.org/)
